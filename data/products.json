@@ -1,0 +1,8 @@
+[
+  {"id": "P001", "name": "Lenovo IdeaPad 5 Laptop", "category": "laptop", "price": 650, "stock": 12},
+  {"id": "P002", "name": "Dell XPS 13 Laptop", "category": "laptop", "price": 1199, "stock": 4},
+  {"id": "P003", "name": "Logitech MX Master 3S Mouse", "category": "accessory", "price": 99, "stock": 30},
+  {"id": "P004", "name": "Keychron K2 Mechanical Keyboard", "category": "accessory", "price": 89, "stock": 0},
+  {"id": "P005", "name": "Samsung 27-inch 4K Monitor", "category": "monitor", "price": 329, "stock": 7},
+  {"id": "P006", "name": "Sony WH-1000XM5 Headphones", "category": "audio", "price": 399, "stock": 15}
+]
